@@ -1,0 +1,15 @@
+# Python 环境与缓存
+.venv/
+__pycache__/
+*.pyc
+
+# 行情数据缓存（300只股票全量日线，体积大且可随时重新下载）
+data_cache/
+
+# 运行日志与临时文件
+*.log
+_diag.py
+
+# IDE
+.vscode/
+.idea/

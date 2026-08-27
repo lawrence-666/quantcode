@@ -1,0 +1,6 @@
+akshare
+backtrader
+matplotlib
+numpy
+pandas
+scipy
